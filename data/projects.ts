@@ -16,6 +16,114 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "medibook",
+    title: "MediBook — Clinic Appointment Management System",
+    shortTitle: "MediBook",
+    description:
+      "Developed a full-stack clinic appointment management system with separate dashboards for patients, doctors, and administrators, featuring authentication, role-based access control, doctor profiles, and appointment management.",
+    technologies: [
+      "Next.js 16",
+      "React",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+      "bcryptjs",
+      "REST API",
+      "Tailwind CSS",
+      "Vercel",
+      "Render",
+    ],
+    features: [
+      "User registration",
+      "User login",
+      "JWT authentication",
+      "HTTP-only authentication cookies",
+      "Role-based authorization",
+      "Patient dashboard",
+      "Doctor dashboard",
+      "Admin dashboard",
+      "Doctor profiles",
+      "Appointment management",
+      "Protected routes",
+      "Backend API integration",
+      "Responsive UI",
+    ],
+    highlights: [
+      "Developed a Next.js frontend with dedicated dashboards for patients, doctors, and administrators.",
+      "Built backend REST APIs using Node.js, Express.js, and MongoDB.",
+      "Implemented JWT authentication with HTTP-only cookies and role-based access control.",
+      "Integrated frontend and backend authentication flows with protected routes and role-based redirects.",
+      "Deployed the frontend on Vercel and backend on Render.",
+    ],
+    learnings: [
+      "Building and integrating a full-stack application using Next.js and Express.js.",
+      "Implementing authentication with JWT and HTTP-only cookies.",
+      "Managing role-based access control across multiple dashboards.",
+      "Designing REST APIs and MongoDB data models.",
+      "Handling frontend-backend communication and deployment.",
+    ],
+    github: "https://github.com/zaynabhwayji/mediBook-server",
+    liveDemo: "https://medi-book-coral.vercel.app/",
+    featured: true,
+    image: "/projects/medibook.svg",
+    accent: "sage",
+  },
+
+  {
+    slug: "routebook",
+    title: "RouteBook — Van Sales & Inventory Management System",
+    shortTitle: "RouteBook",
+    description:
+      "Contributed to a team-based van sales and inventory management system built with Django and PostgreSQL, supporting daily van operations, stock loading, cash sales, reconciliation, and supervisor-controlled corrections.",
+    technologies: [
+      "Python",
+      "Django 5",
+      "PostgreSQL",
+      "Bootstrap 5",
+      "Docker",
+      "Docker Compose",
+      "Gunicorn",
+      "Git",
+      "GitHub",
+    ],
+    features: [
+      "Supervisor and driver roles",
+      "Van day management",
+      "Driver assignment",
+      "Initial stock loading",
+      "Cash sales",
+      "Inventory tracking",
+      "Daily reconciliation",
+      "Physical stock counting",
+      "Supervisor-controlled corrections",
+      "Transaction history",
+      "Database constraints",
+      "Automated tests",
+    ],
+    highlights: [
+      "Contributed to backend service development within a team-based Django project.",
+      "Worked on business logic for van day operations, stock loading, sales, reconciliation, and sale corrections.",
+      "Implemented transactional operations using Django ORM and PostgreSQL.",
+      "Worked with validation, permissions, database constraints, and automated tests.",
+      "Contributed to a Docker Compose setup for the application environment.",
+    ],
+    learnings: [
+      "Structuring backend business logic using Django service layers.",
+      "Working with database transactions and PostgreSQL constraints.",
+      "Implementing role-based permissions and business rules.",
+      "Testing backend services and handling business validation errors.",
+      "Collaborating through Git branches, commits, and pull requests.",
+    ],
+    github: "https://github.com/zaynabhwayji/routebook-mvp",
+    featured: true,
+    image: "/projects/routebook.svg",
+    accent: "lavender",
+  },
+
+  {
     slug: "techtalks",
     title: "TechTalks — Developer Community Platform",
     shortTitle: "TechTalks",
@@ -164,6 +272,7 @@ export const projects: Project[] = [
     image: "/projects/mongodb-rest-api.svg",
     accent: "sage",
   },
+
   {
     slug: "academya",
     title: "Academya — Course Enrollment Platform",
@@ -205,6 +314,7 @@ export const projects: Project[] = [
     image: "/projects/academya.svg",
     accent: "blush",
   },
+
   {
     slug: "task-manager-app",
     title: "Task Manager App",
@@ -245,6 +355,7 @@ export const projects: Project[] = [
     image: "/projects/task-manager-app.svg",
     accent: "rose",
   },
+
   {
     slug: "shopreact",
     title: "ShopReact — E-Commerce Application",
@@ -285,6 +396,7 @@ export const projects: Project[] = [
     image: "/projects/shopreact.svg",
     accent: "lavender",
   },
+
   {
     slug: "weather-app",
     title: "Weather App",
@@ -322,6 +434,7 @@ export const projects: Project[] = [
     image: "/projects/weather-app.svg",
     accent: "sage",
   },
+
   {
     slug: "react-context-api-mini-shop",
     title: "React Context API Mini Shop",
@@ -359,6 +472,7 @@ export const projects: Project[] = [
     image: "/projects/react-context-api-mini-shop.svg",
     accent: "blush",
   },
+
   {
     slug: "shoplite",
     title: "ShopLite — E-Commerce Store",
@@ -396,6 +510,7 @@ export const projects: Project[] = [
     image: "/projects/shoplite.svg",
     accent: "rose",
   },
+
   {
     slug: "todo-list-app",
     title: "Todo List App",
